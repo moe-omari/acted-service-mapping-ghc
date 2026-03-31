@@ -996,7 +996,7 @@ export default function Home() {
   // Initialize map (wait for Leaflet to load)
   useEffect(() => {
     const L = leafletRef.current;
-    if (!leafletReady || !L || mapRef.current || !mapContainerRef.current) return;
+    if (!leafletReady || loading || !L || mapRef.current || !mapContainerRef.current || !services.length) return;
 
     const initialCenter = userLocation || DEFAULT_MAP_CENTER;
     const initialZoom = userLocation ? USER_LOCATION_ZOOM : DEFAULT_MAP_ZOOM;
@@ -1082,7 +1082,7 @@ export default function Home() {
       setIsSatelliteView(false);
       setMapReady(false);
     };
-  }, [leafletReady, userLocation, services]);
+  }, [leafletReady, loading, userLocation, services]);
 
   useEffect(() => {
     if (!mapReady || !mapRef.current || !leafletRef.current) return;
