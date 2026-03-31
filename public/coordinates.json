@@ -1,0 +1,1029 @@
+[
+  {
+    "id": 1,
+    "name": "Community Space",
+    "siteName": "Al-Farra Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.360035,
+      "longitude": 34.270306
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 2,
+    "name": "Community Space",
+    "siteName": "Al-Shorbaji",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.363436,
+      "longitude": 34.270705
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 3,
+    "name": "Community Space",
+    "siteName": "Al-Hayat",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.362092,
+      "longitude": 34.266418
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 4,
+    "name": "Community Space",
+    "siteName": "Al-Shahri",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.361347,
+      "longitude": 34.269997
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 5,
+    "name": "Community Space",
+    "siteName": "Al-Quds Site (Abdeen Area)",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.360058,
+      "longitude": 34.26543
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 6,
+    "name": "Community Space",
+    "siteName": "Al-Nakheel and Al-Zytoon Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.361111,
+      "longitude": 34.266037
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 7,
+    "name": "Community Space",
+    "siteName": "Al-Fedaa Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.35977,
+      "longitude": 34.263876
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 8,
+    "name": "Community Space",
+    "siteName": "Wijdan Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.358243,
+      "longitude": 34.26827
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 9,
+    "name": "Community Space",
+    "siteName": "Yafa Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.357908,
+      "longitude": 34.268505
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 10,
+    "name": "Community Space",
+    "siteName": "Al-Karam",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.364027,
+      "longitude": 34.276211
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 12,
+    "name": "Community Space",
+    "siteName": "Al-Farooq Site (Abu Farooq Area)",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.36362,
+      "longitude": 34.27162
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 13,
+    "name": "Community Space",
+    "siteName": "Shady Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.36247,
+      "longitude": 34.27254
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 14,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Al-Mosalla Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.36052,
+      "longitude": 34.27329
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 15,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Al-Farra Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.360533,
+      "longitude": 34.269962
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 16,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Al-Quds Site (Al-Hayat Area)",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.363693,
+      "longitude": 34.26949
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 17,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Hayat Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.362233,
+      "longitude": 34.267122
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 18,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Al-Shahri",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.361187,
+      "longitude": 34.269398
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 19,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Al-Farooq Site (Al-Hayat Area)",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.362048,
+      "longitude": 34.266925
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 20,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Al-Quds Site (Abdeen Area)",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.359625,
+      "longitude": 34.264948
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 21,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Al-Nakheel and Al-Zytoon Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.360797,
+      "longitude": 34.265772
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 22,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Al-Fedaa Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.359994,
+      "longitude": 34.263391
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 23,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Wijdan Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.358312,
+      "longitude": 34.26927
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 24,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Al-Jawhari Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.357893,
+      "longitude": 34.266585
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 25,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Al-Rimal Al-Thahabiea Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.35658,
+      "longitude": 34.266529
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 26,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Al-Shaheed Jameel Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.356508,
+      "longitude": 34.269575
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 27,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Al-Malaab Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.362574,
+      "longitude": 34.277103
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 28,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Al-Karam Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.364027,
+      "longitude": 34.276211
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 29,
+    "name": "Water Trucking Distribution Point",
+    "siteName": "Al-Farooq Site (Abu Farooq Area)",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.366008,
+      "longitude": 34.273847
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 31,
+    "name": "Health Space/Clinic - UNRWA",
+    "siteName": "Al-Farra Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.360879,
+      "longitude": 34.270514
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 32,
+    "name": "Health Space/Clinic - PRCS",
+    "siteName": "Hanoon Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.360879,
+      "longitude": 34.270514
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 33,
+    "name": "Health Space/Clinic - PRCS",
+    "siteName": "Al-Farooq Site (Al-Hayat Area)",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.360879,
+      "longitude": 34.270514
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 34,
+    "name": "Health Space/Clinic - PRCS",
+    "siteName": "Al-Nakheel and Al-Zytoon Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.360556,
+      "longitude": 34.266944
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 35,
+    "name": "Health Space/Clinic - Abdelshafi Org",
+    "siteName": "Al-Karam Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.364468,
+      "longitude": 34.275855
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 36,
+    "name": "Health Space/Clinic - Project Hoppe",
+    "siteName": "Garb Al-Shaleh Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.36669,
+      "longitude": 34.27382
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 37,
+    "name": "Health Space/Clinic - Rahma Around the world",
+    "siteName": "Al-Farooq Site (Abu Farooq Area)",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.365502,
+      "longitude": 34.271563
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 38,
+    "name": "Community Kitchen (Tekeya) - WCK",
+    "siteName": "Al-Mosalla Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.35963,
+      "longitude": 34.270168
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 39,
+    "name": "Community Kitchen (Tekeya) - Wafaa Al-Mohsineen",
+    "siteName": "Al-Farra Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.359627,
+      "longitude": 34.268566
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 40,
+    "name": "Community Kitchen (Tekeya) - WCK",
+    "siteName": "Al-Quds Site (Al-Hayat Area)",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.362782,
+      "longitude": 34.268443
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 41,
+    "name": "Community Kitchen (Tekeya) - Al-Fares Al-Shahem",
+    "siteName": "Al-Fedaa Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.36,
+      "longitude": 34.264167
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 42,
+    "name": "Community Kitchen (Tekeya) - WCK",
+    "siteName": "Al-Karam Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.363089,
+      "longitude": 34.277276
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 43,
+    "name": "Community Kitchen (Tekeya) - Rahma Around the world",
+    "siteName": "Al-Quds Site (Al-Hayat Area)",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.364807,
+      "longitude": 34.27114
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 44,
+    "name": "TLS/School - UNICEF",
+    "siteName": "Al-Mosalla Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.36052,
+      "longitude": 34.27329
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 45,
+    "name": "TLS/School",
+    "siteName": "Al-Farra Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.36056,
+      "longitude": 34.270225
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 46,
+    "name": "TLS/School - UNICEF",
+    "siteName": "Al-Farooq Site (Al-Hayat Area)",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.36043,
+      "longitude": 34.266674
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 47,
+    "name": "TLS/School - Al-Sahabah Organization",
+    "siteName": "Al-Farooq Site (Al-Hayat Area)",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.36493,
+      "longitude": 34.271812
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 48,
+    "name": "Community Space",
+    "siteName": "Al-Jawhari Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.357893,
+      "longitude": 34.266585
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 49,
+    "name": "TLS/School - UNICEF",
+    "siteName": "Al-Nakheel and Al-Zytoon Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.360833,
+      "longitude": 34.265833
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 50,
+    "name": "Nutrition Center - WFP/UNICEF",
+    "siteName": "Al-Farra Site",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.360035,
+      "longitude": 34.270306
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 51,
+    "name": "Nutrition Center - Save the Children",
+    "siteName": "Al-Quds Site (Al-Hayat Area)",
+    "governorate": "Khanyounis",
+    "area": "Mawasi Khanyounis",
+    "coordinates": {
+      "latitude": 31.363543,
+      "longitude": 34.26953
+    },
+    "focal": "",
+    "focal phone number": ""
+  },
+  {
+    "id": 487,
+    "name": "Health Space/Clinic - Al-Shifa Hospital - phone need to edit",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.524323,
+      "longitude": 34.443496
+    }
+  },
+  {
+    "id": 488,
+    "name": "Health Space/Clinic - Public Aid Hospital",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.510274,
+      "longitude": 34.458461
+    }
+  },
+  {
+    "id": 489,
+    "name": "Health Space/Clinic - IMC Field Hospital",
+    "siteName": "",
+    "governorate": "Deir Al-Balah",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.433017,
+      "longitude": 34.346181
+    }
+  },
+  {
+    "id": 490,
+    "name": "Health Space/Clinic - Al-Aqsa Hospital",
+    "siteName": "",
+    "governorate": "Deir Al-Balah",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.420154,
+      "longitude": 34.359656
+    }
+  },
+  {
+    "id": 491,
+    "name": "Health Space/Clinic - Al-Awda Hospital - Nuseirat",
+    "siteName": "",
+    "governorate": "Al-Nuseirat",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.45219,
+      "longitude": 34.388917
+    }
+  },
+  {
+    "id": 492,
+    "name": "Health Space/Clinic - ICRC Field Hospital",
+    "siteName": "",
+    "governorate": "Rafah",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.341953,
+      "longitude": 34.24342
+    }
+  },
+  {
+    "id": 493,
+    "name": "Health Space/Clinic - UK Med Field Hospital",
+    "siteName": "",
+    "governorate": "Rafah",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.346597,
+      "longitude": 34.24886
+    }
+  },
+  {
+    "id": 494,
+    "name": "Health Space/Clinic - Nasser Hospital",
+    "siteName": "",
+    "governorate": "Khanyounis",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.347181,
+      "longitude": 34.292823
+    }
+  },
+  {
+    "id": 495,
+    "name": "Health Space/Clinic - MSF B Field Hospital Al-Zuwaida",
+    "siteName": "",
+    "governorate": "Al-Zawaida",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.435983,
+      "longitude": 34.35586
+    }
+  },
+  {
+    "id": 496,
+    "name": "Health Space/Clinic - PRCS Saraya Field Hospital Gaza City",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.513708,
+      "longitude": 34.450543
+    }
+  },
+  {
+    "id": 497,
+    "name": "Health Space/Clinic - PRCS Al-Quds Hospital Gaza City",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.505935,
+      "longitude": 34.430417
+    }
+  },
+  {
+    "id": 498,
+    "name": "Health Space/Clinic - Patient Friends Benevolent Society",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.517585,
+      "longitude": 34.4455
+    }
+  },
+  {
+    "id": 499,
+    "name": "Health Space/Clinic - Kuwaiti Field Hospital Heal Palestine",
+    "siteName": "",
+    "governorate": "Khanyounis",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.3575,
+      "longitude": 34.278611
+    }
+  },
+  {
+    "id": 500,
+    "name": "Health Space/Clinic - PRCS field hospital Mawasi Khan Younis",
+    "siteName": "",
+    "governorate": "Khanyounis",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.368143,
+      "longitude": 34.274015
+    }
+  },
+  {
+    "id": 501,
+    "name": "Health Space/Clinic - Al-Amal Hospital",
+    "siteName": "",
+    "governorate": "Khanyounis",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.3513,
+      "longitude": 34.298861
+    }
+  },
+  {
+    "id": 502,
+    "name": "Health Space/Clinic - MSF Belgium - PHCC",
+    "siteName": "",
+    "governorate": "Khanyounis",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.386277,
+      "longitude": 34.292788
+    }
+  },
+  {
+    "id": 503,
+    "name": "Health Space/Clinic - Kamal Adwan",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.5381144,
+      "longitude": 34.5004937
+    }
+  },
+  {
+    "id": 504,
+    "name": "Health Space/Clinic - Al Karama",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.5424315,
+      "longitude": 34.4698757
+    }
+  },
+  {
+    "id": 505,
+    "name": "Health Space/Clinic - Mohamed Al Durrah Hospital",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.5141216,
+      "longitude": 34.4795944
+    }
+  },
+  {
+    "id": 506,
+    "name": "Health Space/Clinic - Al-Rantisi",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.5322038,
+      "longitude": 34.4613879
+    }
+  },
+  {
+    "id": 507,
+    "name": "Health Space/Clinic - Al Helou International Hospital",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.525192,
+      "longitude": 34.4474923
+    }
+  },
+  {
+    "id": 508,
+    "name": "Health Space/Clinic - Al Wafaa Rehabilitation Hospital",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.513549,
+      "longitude": 34.4526613
+    }
+  },
+  {
+    "id": 509,
+    "name": "Health Space/Clinic - Assahaba Medical Complex",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.5176331,
+      "longitude": 34.4595661
+    }
+  },
+  {
+    "id": 510,
+    "name": "Health Space/Clinic - Al Ahli Arab Hospital",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.5053254,
+      "longitude": 34.4617348
+    }
+  },
+  {
+    "id": 511,
+    "name": "Health Space/Clinic - Haifa Charity Hospital",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.5075803,
+      "longitude": 34.4724815
+    }
+  },
+  {
+    "id": 512,
+    "name": "Health Space/Clinic - St. John's Eye Hospital",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.5132772,
+      "longitude": 34.4379915
+    }
+  },
+  {
+    "id": 513,
+    "name": "Health Space/Clinic - Yaffa Hospital",
+    "siteName": "",
+    "governorate": "Deir Al-Balah",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.4181315,
+      "longitude": 34.3451955
+    }
+  },
+  {
+    "id": 514,
+    "name": "Health Space/Clinic - Dar Essalam Hospital",
+    "siteName": "",
+    "governorate": "Khanyounis",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.3516981,
+      "longitude": 34.3210272
+    }
+  },
+  {
+    "id": 515,
+    "name": "Health Space/Clinic - Al-Khair Hospital",
+    "siteName": "",
+    "governorate": "Khanyounis",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.3543958,
+      "longitude": 34.2811647
+    }
+  },
+  {
+    "id": 516,
+    "name": "Health Space/Clinic - IMC Field Hospital",
+    "siteName": "",
+    "governorate": "Gaza City",
+    "area": "",
+    "focal": "",
+    "focal phone number": "",
+    "coordinates": {
+      "latitude": 31.5171941,
+      "longitude": 34.4371911
+    }
+  }
+]
